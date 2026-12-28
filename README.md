@@ -30,7 +30,7 @@ Desenvolvedor full stack com foco em TypeScript, do banco de dados à interface.
 ### Contato
 
 <p>
-  <a href="https://laurindodev.vercel.app/"><img src="./assets/botao-portfolio.svg" height="42" alt="Portfólio"></a>
+  <a href="https://laurindodev.vercel.app/" target="blanck"><img src="./assets/botao-portfolio.svg" height="42" alt="Portfólio"></a>
   <a href="https://www.linkedin.com/in/caio-laurindo-4b676b31b/"><img src="./assets/botao-linkedin.svg" height="42" alt="LinkedIn"></a>
   <a href="mailto:caiolaurindodev@gmail.com"><img src="./assets/botao-email.svg" height="42" alt="E-mail"></a>
 </p>
